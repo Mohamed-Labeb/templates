@@ -1,0 +1,112 @@
+*{
+font-family: Arial, Helvetica, sans-serif;
+}
+.header{
+padding-left: 20px;
+background-image: url(/1/imgs/OIP.jpeg) ;
+background-repeat: no-repeat;
+
+background-size: cover;
+     
+}
+.container{
+     display: flex;
+     justify-content: space-evenly;
+     align-items: center;
+}
+.header .links{
+position: relative;
+transition: 6s;
+}
+.icon{
+     width: 150px;
+
+}
+.header .links .dashs{
+width: 30px;
+display: flex;
+flex-wrap: wrap;
+cursor: pointer;
+
+justify-content: flex-end;
+
+}
+.header .links:hover .dashs span:nth-child(2){
+     width: 100%;
+     
+}
+
+.header .links .dashs span{
+     background-color: black;
+     margin-bottom: 5px;
+}
+.header .links .dashs span:first-child{
+     width: 100%;
+     height: 3px;
+}
+.header .links .dashs span:nth-child(2){
+     width: 50%;
+     height: 3px;
+     transition: 0.6s;
+}
+
+.header .links .dashs span:last-child{
+     width: 100%;
+     height: 3px;
+}
+.header .links ul{
+     list-style: none;
+     padding: 0;   
+      margin: 0;
+     position: absolute;
+     right: 0;
+     display: none;
+     width: 350px;
+     top: 120%;
+     background-color: #eee;
+     
+     
+}
+
+.header .links:hover ul {
+     cursor: pointer;
+
+     display: block;
+}
+
+.header .links ul li a{
+     display: block;
+     padding: 20px;
+     text-decoration: none;
+     color: #333;
+     transition: 0.3s;
+}
+.header .links ul li a:hover{
+     padding-left: 20px;
+}
+.header .links ul li:not(:last-child) a
+{
+     border-bottom: solid #ddd 1px ;
+}
+.head-photo{
+    width: 100%;
+}
+.header .text{
+     display: flex;
+     align-items: center;
+    flex-direction: column;
+    padding-top: 40px;
+}
+/* .header .text{
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%,-50%);
+} */
+ /* .header-photo img{
+     width:80%;
+     padding-left: 150px;
+     height: 500px;
+ background-size: cover;
+ 
+ } */
